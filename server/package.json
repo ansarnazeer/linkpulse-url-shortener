@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.2"},"devDependencies":{"@types/express":"^4.17.21","@types/node":"^22.10.2","tsx":"^4.19.2","typescript":"^5.7.2"},"name":"linkpulse-server","private":true,"scripts":{"build":"tsc","dev":"tsx watch src/index.ts","start":"node dist/index.js","test":"tsx --test test/api.test.ts"},"type":"module","version":"1.0.0"}
